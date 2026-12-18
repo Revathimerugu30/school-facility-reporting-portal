@@ -18,7 +18,7 @@ Notifications and analytics dashboard
 
 Tech Stack
 
-React,Tailwind CSS, Node.js, Express, MongoDB
+React,Tailwind CSS, Node.js, MongoDB
 
 Run Locally
 
